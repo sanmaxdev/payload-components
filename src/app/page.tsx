@@ -5,6 +5,7 @@ import { CatalogSection } from '@/components/site/sections/CatalogSection'
 import { CommunityCta } from '@/components/site/sections/CommunityCta'
 import { FaqSection } from '@/components/site/sections/FaqSection'
 import { HeroSection } from '@/components/site/sections/HeroSection'
+import { InstallProofSection } from '@/components/site/sections/InstallProofSection'
 import { StackBand } from '@/components/site/sections/StackBand'
 import { TaxSection } from '@/components/site/sections/TaxSection'
 import { WiringSection } from '@/components/site/sections/WiringSection'
@@ -34,6 +35,7 @@ export default function HomePage() {
         <StackBand />
         <TaxSection />
         <WorkflowSection />
+        <InstallProofSection />
         <WiringSection />
         <CatalogSection />
         <FaqSection />
